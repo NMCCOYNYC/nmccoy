@@ -920,6 +920,9 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   margin: 0;
   text-wrap: pretty;
 }
+.impact-commitment__body + .impact-commitment__body {
+  margin-top: 1.35em;
+}
 .impact-commitment__visual {
   position: relative;
   overflow: hidden;

@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Impact",
   description:
-    "Each NMCCOY collection begins with a place. Desert Illusions will donate a portion of proceeds to support arts and culture in the American Southwest.",
+    "Each NMCCOY collection begins with a place. A portion of proceeds from Carried Light has been designated to support the Heard Museum in Phoenix, Arizona.",
   path: "/impact",
 });
 
@@ -66,12 +66,17 @@ export default function ImpactPage() {
               <span className="impact-commitment__line">the Southwest</span>
             </h2>
             <p className="impact-commitment__body">
-              For Desert Illusions, NMCCOY will donate a portion of proceeds to
-              support arts and culture in the American Southwest, with an inaugural
-              contribution planned for the Heard Museum. The museum&apos;s
-              commitment to advancing American Indian art, culture, and creative
-              expression reflects the spirit of the collection and the region that
-              inspired it.
+              Rooted in the landscapes and cultural heritage of the American
+              Southwest, Desert Illusions marks the beginning of NMCCOY&apos;s
+              commitment to giving back.
+            </p>
+            <p className="impact-commitment__body">
+              A portion of proceeds from Carried Light has been designated to
+              support the Heard Museum in Phoenix, Arizona, with an inaugural
+              contribution planned. The museum&apos;s dedication to advancing
+              American Indian art, supporting Indigenous artists and preserving
+              cultural heritage reflects our desire to give back to the region
+              that inspired this collection.
             </p>
           </FadeIn>
         </div>
